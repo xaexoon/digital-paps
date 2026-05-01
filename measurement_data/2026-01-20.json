@@ -1,0 +1,23 @@
+[
+  {
+    "tag_number": "5",
+    "exercise_type": "sitAndReach",
+    "unit": "cm",
+    "gender": "F",
+    "age": 13,
+    "grade": 3,
+    "timestamp": "2026-01-20T13:13:52.868994",
+    "value": 9.7
+  },
+  {
+    "tag_number": "5",
+    "exercise_type": "50mRun",
+    "unit": "초",
+    "gender": "F",
+    "age": 13,
+    "grade": 5,
+    "timestamp": "2026-01-20T17:13:39.589723",
+    "value": 13.75,
+    "lane_id": 3
+  }
+]

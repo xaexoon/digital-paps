@@ -1,0 +1,13 @@
+[
+  {
+    "tag_number": "24",
+    "exercise_type": "50mRun",
+    "unit": "초",
+    "gender": "female",
+    "age": 12,
+    "timestamp": "2026-02-02T18:37:09.212637",
+    "lane_id": 1,
+    "value": 2.43,
+    "grade": 1
+  }
+]

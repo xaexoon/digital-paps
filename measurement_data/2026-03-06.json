@@ -1,0 +1,17 @@
+[
+  {
+    "tag_number": "4",
+    "exercise_type": "bodyMeasurement",
+    "unit": "cm/kg",
+    "gender": "male",
+    "age": 11,
+    "timestamp": "2026-03-06T17:46:41.002308",
+    "measured_dt": "2026-03-06T17:46:41.002314",
+    "height": 180.5,
+    "weight": 78.8,
+    "bmi": 24.2,
+    "value": 24.2,
+    "grade": "경도비만",
+    "score": 3
+  }
+]

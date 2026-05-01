@@ -1,0 +1,96 @@
+[
+  {
+    "tag_number": "6",
+    "exercise_type": "bodyMeasurement",
+    "unit": "cm/kg",
+    "gender": "male",
+    "age": 14,
+    "timestamp": "2026-02-20T11:13:53.581939",
+    "measured_dt": "2026-02-20T11:13:53.581952",
+    "height": 40.0,
+    "weight": 3.2,
+    "bmi": 20.0,
+    "value": 20.0,
+    "grade": "정상",
+    "score": 20
+  },
+  {
+    "tag_number": "6",
+    "exercise_type": "gripStrength",
+    "unit": "kg",
+    "gender": "male",
+    "age": 14,
+    "timestamp": "2026-02-20T11:24:55.719468",
+    "measured_dt": "2026-02-20T11:24:55.719473",
+    "right": 15.2,
+    "left": 20.2,
+    "value": 20.2,
+    "grade": 4
+  },
+  {
+    "tag_number": "6",
+    "exercise_type": "rollingUp",
+    "unit": "회",
+    "gender": "male",
+    "age": 14,
+    "timestamp": "2026-02-20T11:20:48.476415",
+    "measured_dt": "2026-02-20T11:20:48.476421",
+    "value": 0.0,
+    "grade": 5
+  },
+  {
+    "tag_number": "2",
+    "exercise_type": "shuttleRun",
+    "unit": "회",
+    "gender": "male",
+    "age": 11,
+    "timestamp": "2026-02-20T14:13:44.519625",
+    "measured_dt": "2026-02-20T14:13:44.519633",
+    "value": 0.0,
+    "grade": 5
+  },
+  {
+    "tag_number": "1",
+    "exercise_type": "shuttleRun",
+    "unit": "회",
+    "gender": "female",
+    "age": 15,
+    "timestamp": "2026-02-20T14:13:47.624719",
+    "measured_dt": "2026-02-20T14:13:47.624724",
+    "value": 0.0,
+    "grade": 5
+  },
+  {
+    "tag_number": "4",
+    "exercise_type": "shuttleRun",
+    "unit": "회",
+    "gender": "male",
+    "age": 11,
+    "timestamp": "2026-02-20T14:13:50.415444",
+    "measured_dt": "2026-02-20T14:13:50.415449",
+    "value": 0.0,
+    "grade": 5
+  },
+  {
+    "tag_number": "24",
+    "exercise_type": "shuttleRun",
+    "unit": "회",
+    "gender": "female",
+    "age": 12,
+    "timestamp": "2026-02-20T14:14:45.938301",
+    "measured_dt": "2026-02-20T14:14:45.938314",
+    "value": 0.0,
+    "grade": 5
+  },
+  {
+    "tag_number": "6",
+    "exercise_type": "shuttleRun",
+    "unit": "회",
+    "gender": "male",
+    "age": 14,
+    "timestamp": "2026-02-20T14:14:43.530090",
+    "measured_dt": "2026-02-20T14:14:43.530102",
+    "value": 0.0,
+    "grade": 5
+  }
+]

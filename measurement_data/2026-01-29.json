@@ -1,0 +1,28 @@
+[
+  {
+    "tag_number": "4",
+    "exercise_type": "bodyMeasurement",
+    "unit": "cm/kg",
+    "gender": "male",
+    "age": 11,
+    "timestamp": "2026-01-29T16:25:51.267209",
+    "height": 0,
+    "weight": 0,
+    "bmi": null,
+    "value": null,
+    "grade": null
+  },
+  {
+    "tag_number": "24",
+    "exercise_type": "bodyMeasurement",
+    "unit": "cm/kg",
+    "gender": "female",
+    "age": 12,
+    "timestamp": "2026-01-29T16:49:33.214946",
+    "height": 106.0,
+    "weight": 16.4,
+    "bmi": 14.6,
+    "value": 14.6,
+    "grade": "저체중"
+  }
+]

@@ -1,0 +1,64 @@
+[
+  {
+    "tag_number": "24",
+    "exercise_type": "shuttleRun",
+    "unit": "회",
+    "gender": "female",
+    "age": 12,
+    "timestamp": "2026-02-12T12:16:49.168146",
+    "value": 0.0,
+    "grade": 5
+  },
+  {
+    "tag_number": "24",
+    "exercise_type": "gripStrength",
+    "unit": "kg",
+    "gender": "female",
+    "age": 12,
+    "timestamp": "2026-02-12T10:12:19.023835",
+    "right": 19.7,
+    "left": 22.2,
+    "value": 22.2,
+    "grade": 2
+  },
+  {
+    "tag_number": "1",
+    "exercise_type": "shuttleRun",
+    "unit": "회",
+    "gender": "female",
+    "age": 15,
+    "timestamp": "2026-02-12T12:16:59.973540",
+    "value": 0.0,
+    "grade": 5
+  },
+  {
+    "tag_number": "2",
+    "exercise_type": "shuttleRun",
+    "unit": "회",
+    "gender": "male",
+    "age": 11,
+    "timestamp": "2026-02-12T17:07:57.747408",
+    "value": 0.0,
+    "grade": 5
+  },
+  {
+    "tag_number": "6",
+    "exercise_type": "shuttleRun",
+    "unit": "회",
+    "gender": "male",
+    "age": 14,
+    "timestamp": "2026-02-12T12:16:45.349454",
+    "value": 0.0,
+    "grade": 5
+  },
+  {
+    "tag_number": "4",
+    "exercise_type": "shuttleRun",
+    "unit": "회",
+    "gender": "male",
+    "age": 11,
+    "timestamp": "2026-02-12T12:16:34.582561",
+    "value": 0.0,
+    "grade": 1
+  }
+]

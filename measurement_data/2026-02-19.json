@@ -1,0 +1,30 @@
+[
+  {
+    "tag_number": "6",
+    "exercise_type": "bodyMeasurement",
+    "unit": "cm/kg",
+    "gender": "male",
+    "age": 14,
+    "timestamp": "2026-02-19T18:03:08.410181",
+    "measured_dt": "2026-02-19T18:03:08.410200",
+    "height": 38.5,
+    "weight": 4.4,
+    "bmi": 29.7,
+    "value": 29.7,
+    "grade": "경도비만",
+    "score": 2
+  },
+  {
+    "tag_number": "6",
+    "exercise_type": "gripStrength",
+    "unit": "kg",
+    "gender": "male",
+    "age": 14,
+    "timestamp": "2026-02-19T15:42:55.635133",
+    "measured_dt": "2026-02-19T15:42:55.635149",
+    "right": 18.4,
+    "left": 22.0,
+    "value": 22.0,
+    "grade": 4
+  }
+]

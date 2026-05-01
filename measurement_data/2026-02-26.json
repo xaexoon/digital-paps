@@ -1,0 +1,16 @@
+[
+  {
+    "tag_number": "4",
+    "exercise_type": "gripStrength",
+    "unit": "kg",
+    "gender": "male",
+    "age": 11,
+    "timestamp": "2026-02-26T17:51:51.237956",
+    "measured_dt": "2026-02-26T17:51:51.238005",
+    "right": 16.8,
+    "left": 13.8,
+    "value": 16.8,
+    "grade": 3,
+    "score": 10
+  }
+]

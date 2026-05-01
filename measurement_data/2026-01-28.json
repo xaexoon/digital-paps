@@ -1,0 +1,41 @@
+[
+  {
+    "exercise_type": "gripStrength",
+    "unit": "kg",
+    "right_1": 14.2,
+    "right_2": 27.9,
+    "left_1": 11.1,
+    "left_2": 11.1,
+    "jump_1": null,
+    "jump_2": null,
+    "value": 27.9,
+    "grade": 2,
+    "lane_id": null,
+    "tag_number": 4,
+    "gender": "male",
+    "age": 11,
+    "timestamp": "2026-01-28T14:33:58.045774"
+  },
+  {
+    "tag_number": "4",
+    "exercise_type": "gripStrength",
+    "unit": "kg",
+    "gender": "male",
+    "age": 11,
+    "timestamp": "2026-01-28T15:22:13.230999",
+    "right": 0,
+    "left": 0,
+    "value": 0,
+    "grade": null
+  },
+  {
+    "tag_number": "4",
+    "exercise_type": "sitAndReach",
+    "unit": "cm",
+    "gender": "male",
+    "age": 11,
+    "timestamp": "2026-01-28T15:23:08.476363",
+    "value": -20.0,
+    "grade": null
+  }
+]
